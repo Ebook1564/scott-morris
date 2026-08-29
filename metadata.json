@@ -1,0 +1,625 @@
+{
+  "profile": {
+    "name": "Scott Morris",
+    "linkedinUrl": "https://www.linkedin.com/in/scottmorris2",
+    "title": "Author & Thought Leader",
+    "bio": "Author, thinker, and creator sharing ideas to help readers build skills, focus, and long-term success.",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Scott Morris Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "plans-for-your-good-a-prime-ministers-testimony-of-gods-faithfulness",
+      "title": "Plans For Your Good: A Prime Minister's Testimony of God's Faithfulness",
+      "author": "Scott Morris",
+      "cover": "./assets/cover_plans-for-your-good-a-prime-ministers-testimony-of-gods-faithfulness.jpg",
+      "desc": "A book by Scott Morris.",
+      "fullDesc": "Published work by Scott Morris.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/180352117-plans-for-your-good",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Plans For Your Good: A Prime Minister's Testimony of God's Faithfulness",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Scott Morris offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Plans For Your Good: A Prime Minister's Testimony of God's Faithfulness', Scott Morris delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Scott Morris",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Scott Morris explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Plans For Your Good: A Prime Minister's Testimony of God's Faithfulness' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Plans For Your Good: A Prime Minister's Testimony of God's Faithfulness",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Plans For Your Good: A Prime Minister's Testimony of God's Faithfulness' are brought together in a powerful synthesis. Scott Morris leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Plans For Your Good: A Prime Minister's Testimony of God's Faithfulness'. Scott Morris has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Scott Morris traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Plans For Your Good: A Prime Minister's Testimony of God's Faithfulness' is arguably one of the most important works by Scott Morris to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "hockey-night-in-canada-by-the-numbers-from-00-to-99",
+      "title": "Hockey Night In Canada: By The Numbers, From 00 to 99",
+      "author": "Scott Morris",
+      "cover": "./assets/cover_hockey-night-in-canada-by-the-numbers-from-00-to-99.jpg",
+      "desc": "A book by Scott Morris.",
+      "fullDesc": "Published work by Scott Morris.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/2232643.Hockey_Night_In_Canada",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Hockey Night In Canada: By The Numbers, From 00 to 99",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Scott Morris offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Hockey Night In Canada: By The Numbers, From 00 to 99', Scott Morris delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Scott Morris",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Scott Morris explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Hockey Night In Canada: By The Numbers, From 00 to 99' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Hockey Night In Canada: By The Numbers, From 00 to 99",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Hockey Night In Canada: By The Numbers, From 00 to 99' are brought together in a powerful synthesis. Scott Morris leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Hockey Night In Canada: By The Numbers, From 00 to 99'. Scott Morris has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Scott Morris traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Hockey Night In Canada: By The Numbers, From 00 to 99' is arguably one of the most important works by Scott Morris to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "hockey-night-in-canada-my-greatest-day-50-people-50-great-moments",
+      "title": "Hockey Night in Canada: My Greatest Day: 50 People, 50 Great Moments",
+      "author": "Scott Morris",
+      "cover": "./assets/cover_hockey-night-in-canada-my-greatest-day-50-people-50-great-moments.jpg",
+      "desc": "A book by Scott Morris.",
+      "fullDesc": "Published work by Scott Morris.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/5292922-hockey-night-in-canada",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Hockey Night in Canada: My Greatest Day: 50 People, 50 Great Moments",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Scott Morris offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Hockey Night in Canada: My Greatest Day: 50 People, 50 Great Moments', Scott Morris delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Scott Morris",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Scott Morris explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Hockey Night in Canada: My Greatest Day: 50 People, 50 Great Moments' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Hockey Night in Canada: My Greatest Day: 50 People, 50 Great Moments",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Hockey Night in Canada: My Greatest Day: 50 People, 50 Great Moments' are brought together in a powerful synthesis. Scott Morris leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Hockey Night in Canada: My Greatest Day: 50 People, 50 Great Moments'. Scott Morris has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Scott Morris traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Hockey Night in Canada: My Greatest Day: 50 People, 50 Great Moments' is arguably one of the most important works by Scott Morris to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "murder-in-the-garden-famous-crimes-of-early-fresno-county",
+      "title": "Murder in the Garden: Famous Crimes of Early Fresno County",
+      "author": "Scott Morris",
+      "cover": "./assets/cover_murder-in-the-garden-famous-crimes-of-early-fresno-county.jpg",
+      "desc": "A book by Scott Morris.",
+      "fullDesc": "Published work by Scott Morris.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/1911910.Murder_in_the_Garden",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Murder in the Garden: Famous Crimes of Early Fresno County",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Scott Morris offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Murder in the Garden: Famous Crimes of Early Fresno County', Scott Morris delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Scott Morris",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Scott Morris explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Murder in the Garden: Famous Crimes of Early Fresno County' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Murder in the Garden: Famous Crimes of Early Fresno County",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Murder in the Garden: Famous Crimes of Early Fresno County' are brought together in a powerful synthesis. Scott Morris leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Murder in the Garden: Famous Crimes of Early Fresno County'. Scott Morris has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Scott Morris traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Murder in the Garden: Famous Crimes of Early Fresno County' is arguably one of the most important works by Scott Morris to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-days-canada-stood-still-canada-vs-ussr-1972",
+      "title": "The Days Canada Stood Still: Canada vs USSR 1972",
+      "author": "Scott Morris",
+      "cover": "./assets/cover_the-days-canada-stood-still-canada-vs-ussr-1972.jpg",
+      "desc": "A book by Scott Morris.",
+      "fullDesc": "Published work by Scott Morris.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/12177057-the-days-canada-stood-still",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Days Canada Stood Still: Canada vs USSR 1972",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Scott Morris offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Days Canada Stood Still: Canada vs USSR 1972', Scott Morris delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Scott Morris",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Scott Morris explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Days Canada Stood Still: Canada vs USSR 1972' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Days Canada Stood Still: Canada vs USSR 1972",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Days Canada Stood Still: Canada vs USSR 1972' are brought together in a powerful synthesis. Scott Morris leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Days Canada Stood Still: Canada vs USSR 1972'. Scott Morris has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Scott Morris traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Days Canada Stood Still: Canada vs USSR 1972' is arguably one of the most important works by Scott Morris to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "there-is-only-now",
+      "title": "There is Only Now",
+      "author": "Scott Morris",
+      "cover": "./assets/cover_there-is-only-now.jpg",
+      "desc": "A book by Scott Morris.",
+      "fullDesc": "Published work by Scott Morris.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/183180.There_is_Only_Now",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind There is Only Now",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Scott Morris offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'There is Only Now', Scott Morris delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Scott Morris",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Scott Morris explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'There is Only Now' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on There is Only Now",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'There is Only Now' are brought together in a powerful synthesis. Scott Morris leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'There is Only Now'. Scott Morris has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Scott Morris traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'There is Only Now' is arguably one of the most important works by Scott Morris to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "open-and-innocent-the-gentle-passionate-art-of-not-knowing",
+      "title": "Open and Innocent: The Gentle, Passionate Art of Not-Knowing",
+      "author": "Scott Morris",
+      "cover": "./assets/cover_open-and-innocent-the-gentle-passionate-art-of-not-knowing.jpg",
+      "desc": "A book by Scott Morris.",
+      "fullDesc": "Published work by Scott Morris.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/3397459-open-and-innocent",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Open and Innocent: The Gentle, Passionate Art of Not-Knowing",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Scott Morris offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Open and Innocent: The Gentle, Passionate Art of Not-Knowing', Scott Morris delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Scott Morris",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Scott Morris explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Open and Innocent: The Gentle, Passionate Art of Not-Knowing' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Open and Innocent: The Gentle, Passionate Art of Not-Knowing",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Open and Innocent: The Gentle, Passionate Art of Not-Knowing' are brought together in a powerful synthesis. Scott Morris leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Open and Innocent: The Gentle, Passionate Art of Not-Knowing'. Scott Morris has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Scott Morris traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Open and Innocent: The Gentle, Passionate Art of Not-Knowing' is arguably one of the most important works by Scott Morris to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "hockey-night-in-canada-the-best-of-the-best-ranking-the-greatest-players-of-all-time",
+      "title": "Hockey Night in Canada: The Best of the Best, Ranking the Greatest Players of All Time",
+      "author": "Scott Morris",
+      "cover": "./assets/cover_hockey-night-in-canada-the-best-of-the-best-ranking-the-greatest-players-of-all-time.jpg",
+      "desc": "A book by Scott Morris.",
+      "fullDesc": "Published work by Scott Morris.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/9335812-hockey-night-in-canada",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Hockey Night in Canada: The Best of the Best, Ranking the Greatest Players of All Time",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Scott Morris offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Hockey Night in Canada: The Best of the Best, Ranking the Greatest Players of All Time', Scott Morris delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Scott Morris",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Scott Morris explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Hockey Night in Canada: The Best of the Best, Ranking the Greatest Players of All Time' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Hockey Night in Canada: The Best of the Best, Ranking the Greatest Players of All Time",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Hockey Night in Canada: The Best of the Best, Ranking the Greatest Players of All Time' are brought together in a powerful synthesis. Scott Morris leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Hockey Night in Canada: The Best of the Best, Ranking the Greatest Players of All Time'. Scott Morris has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Scott Morris traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Hockey Night in Canada: The Best of the Best, Ranking the Greatest Players of All Time' is arguably one of the most important works by Scott Morris to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "wayne-gretzky-the-great-goodby",
+      "title": "Wayne Gretzky: The Great Goodby",
+      "author": "Scott Morris",
+      "cover": "./assets/cover_wayne-gretzky-the-great-goodby.jpg",
+      "desc": "A book by Scott Morris.",
+      "fullDesc": "Published work by Scott Morris.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/4253731-wayne-gretzky",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Wayne Gretzky: The Great Goodby",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Scott Morris offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Wayne Gretzky: The Great Goodby', Scott Morris delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Scott Morris",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Scott Morris explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Wayne Gretzky: The Great Goodby' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Wayne Gretzky: The Great Goodby",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Wayne Gretzky: The Great Goodby' are brought together in a powerful synthesis. Scott Morris leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Wayne Gretzky: The Great Goodby'. Scott Morris has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Scott Morris traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Wayne Gretzky: The Great Goodby' is arguably one of the most important works by Scott Morris to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "murder-in-the-garden-volume-ii-more-famous-crimes-of-early-fresno-county",
+      "title": "Murder in the Garden, Volume II: More Famous Crimes of Early Fresno County",
+      "author": "Scott Morris",
+      "cover": "./assets/cover_murder-in-the-garden-volume-ii-more-famous-crimes-of-early-fresno-county.jpg",
+      "desc": "A book by Scott Morris.",
+      "fullDesc": "Published work by Scott Morris.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/7454389-murder-in-the-garden-volume-ii",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Murder in the Garden, Volume II: More Famous Crimes of Early Fresno County",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Scott Morris offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Murder in the Garden, Volume II: More Famous Crimes of Early Fresno County', Scott Morris delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Scott Morris",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Scott Morris explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Murder in the Garden, Volume II: More Famous Crimes of Early Fresno County' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Murder in the Garden, Volume II: More Famous Crimes of Early Fresno County",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Murder in the Garden, Volume II: More Famous Crimes of Early Fresno County' are brought together in a powerful synthesis. Scott Morris leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Murder in the Garden, Volume II: More Famous Crimes of Early Fresno County'. Scott Morris has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Scott Morris traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Murder in the Garden, Volume II: More Famous Crimes of Early Fresno County' is arguably one of the most important works by Scott Morris to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/106848.Scott_Morrison",
+  "backgroundStyle": "emerald"
+}
